@@ -6,7 +6,9 @@ title: "Publications"
 
 ## University of Massachusetts Amherst
 
--   Blanchard JL. 2026. Learning R with generative AI in a metagenomic data science course. J Microbiology & Biology Education 0:e00343-25.
+-   Blanchard JL (2026) Warming erodes predictability belowground. Nature Climate Change. https://doi.org/10.1038/s41558-026-02817-4
+
+-   Blanchard JL (2026) Learning R with generative AI in a metagenomic data science course. J Microbiology & Biology Education 0:e00343-25.
 https://doi.org/10.1128/jmbe.00343-25 
 
 -   Anthony WE, Allison SD, Broderick CM, Rodriguez LC, Clum A, Cross H, Eloe-Fadrosh E, Evans S, Fairbanks D, Gallery R, Gontijo JB, Jones J, McDermott J, Pett-Ridge J, Record S, Rodrigues JLM, odriguez-Reillo W, Shek KL, Takacs-Vesbach T, Blanchard JL (2024) From soil to sequence: filling the critical gap in genome-resolved metagenomics is essential to the future of soil microbial ecology. Environmental Microbiome 19, 56 (2024). doi.org/10.1186/s40793-024-00599-w 
